@@ -1,0 +1,4 @@
+# LABEL,SOURCE_UNC_PATH[,DEST_PATH]   (label must match hosts.txt; DEST optional)
+CSY,\\sin-storebox.autodesk.com\localize\PSEB\dm\r2028\csy\px64\33.0.5.0_csy_03\VP_Server,C:\Builds\VP_CSY
+DEU,\\sin-storebox.autodesk.com\localize\PSEB\dm\r2028\deu\px64\33.0.5.0_deu_03\VP_Server
+JPN,\\sin-storebox.autodesk.com\localize\PSEB\dm\r2028\jpn\px64\33.0.5.0_jpn_03\VP_Server
