@@ -1,0 +1,1 @@
+# ecs-vm-build-copy-install-automation
